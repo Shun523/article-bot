@@ -1,93 +1,96 @@
 {
-  "week": "2026-W47",
+  "week": "2026-W48",
   "articles": [
     {
-      "title": "LLMを呼ぶ、その先へ。12のGitHub教材で学ぶAIエンジニアリングのロードマップ",
-      "url": "https://qiita.com/ryosuke_ohori/items/5b4638fab7f9aefbd81a",
-      "stocks": 5,
+      "title": "初心者がダイエットアプリ作ってみた【個人開発】",
+      "url": "https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2",
+      "stocks": 19,
       "tags": [
-        "AI",
-        "LLM",
-        "rag",
-        "AIエージェント",
-        "システム設計"
-      ],
-      "posted": true
-    },
-    {
-      "title": "Jevって高速らしい。じゃあ、一文字ずつ文章を書かせてもLLMより速いのけ？",
-      "url": "https://qiita.com/ryosuke_ohori/items/532719a37f9a1965b1c8",
-      "stocks": 5,
-      "tags": [
-        "生成AI",
-        "LLM",
-        "データ分析",
-        "Jev",
-        "Python"
-      ],
-      "posted": true
-    },
-    {
-      "title": "手書きをやめた途端、ブログが全部AI臭くなったあなたへ！ マシにする方法教えます",
-      "url": "https://qiita.com/minorun365/items/faa50b7662b86e1df29c",
-      "stocks": 11,
-      "tags": [
-        "AI",
+        "個人開発",
+        "初心者",
         "ClaudeCode",
-        "技術ブログ",
-        "文章術",
-        "生成AI"
-      ],
-      "posted": true
-    },
-    {
-      "title": "耳で聞く！ システム設計 視点の 行動経済学 10",
-      "url": "https://qiita.com/maskot1977/items/586eaa16cd4247d56f6f",
-      "stocks": 6,
-      "tags": [
-        "システム設計",
-        "行動経済学",
-        "ChatGPT",
-        "Gemini",
-        "YouTube"
-      ],
-      "posted": true
-    },
-    {
-      "title": "脆弱性の「CVSS 9.8」って結局なに？CVSSの読み方をちゃんと理解する",
-      "url": "https://qiita.com/heki-dm/items/77ecaacd592d1c4459df",
-      "stocks": 11,
-      "tags": [
-        "Security",
-        "脆弱性",
-        "CVSS",
-        "cve"
-      ],
-      "posted": true
-    },
-    {
-      "title": "情報漏えいを公表しないリスクの要点整理",
-      "url": "https://qiita.com/Maruo110/items/385b2c7ef5fbd074e6e2",
-      "stocks": 9,
-      "tags": [
-        "Security",
-        "ランサムウェア",
-        "情報漏えい"
-      ],
-      "posted": true
-    },
-    {
-      "title": "【pre:Inventまとめ】AWSのAIエージェント認証がいろいろ進化！MCPサーバー構築を例に一挙解説",
-      "url": "https://qiita.com/minorun365/items/bd6091f2599a0f37326b",
-      "stocks": 6,
-      "tags": [
-        "AWS",
-        "cognito",
-        "AgentCore",
-        "MCP",
+        "生成AI",
         "AI"
       ],
       "posted": true
+    },
+    {
+      "title": "Reactを使っているそこの学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？",
+      "url": "https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b",
+      "stocks": 7,
+      "tags": [
+        "React",
+        "SpringBoot",
+        "Java",
+        "技術選定",
+        "ポエム"
+      ],
+      "posted": false
+    },
+    {
+      "title": "ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI",
+      "url": "https://qiita.com/k2_naka/items/7ae283ff0157c35aee60",
+      "stocks": 5,
+      "tags": [
+        "ゆうちょ銀行",
+        "勘定系オープン化",
+        "脱メインフレーム",
+        "NTTデータ",
+        "生成AI"
+      ],
+      "posted": false
+    },
+    {
+      "title": "Elasticsearchの権限変更が検索に反映されない事故を防ぐ ACL同期の実装",
+      "url": "https://qiita.com/takumi_engineer/items/d78243f4c4c47c9c960d",
+      "stocks": 4,
+      "tags": [
+        "Elasticsearch",
+        "Django",
+        "Python",
+        "全文検索",
+        "Security"
+      ],
+      "posted": false
+    },
+    {
+      "title": "Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！",
+      "url": "https://qiita.com/yuyanz/items/293c2da6563e53cce85d",
+      "stocks": 30,
+      "tags": [
+        "Microsoft",
+        "M365",
+        "copilot",
+        "なんでもCopilot",
+        "AI"
+      ],
+      "posted": false
+    },
+    {
+      "title": "GASエディタに Gemini が来ない。聞いたら、とっくに来てた ── 爆速生成を GASクイックで資産化する話",
+      "url": "https://qiita.com/shu15511551/items/a71b5715cacb83fa055c",
+      "stocks": 5,
+      "tags": [
+        "Gemini",
+        "Python",
+        "AIエージェント",
+        "AI",
+        "ClaudeCode"
+      ],
+      "posted": false
+    },
+    {
+      "title": "【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた",
+      "url": "https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0",
+      "stocks": 7,
+      "tags": [
+        "AWS",
+        "lambda",
+        "IAM",
+        "Terraform",
+        "ネタ"
+      ],
+      "posted": false
     }
   ]
 }
