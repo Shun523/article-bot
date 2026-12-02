@@ -38,7 +38,7 @@
         "NTTデータ",
         "生成AI"
       ],
-      "posted": false
+      "posted": true
     },
     {
       "title": "Elasticsearchの権限変更が検索に反映されない事故を防ぐ ACL同期の実装",
