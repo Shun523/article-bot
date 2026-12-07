@@ -1,96 +1,93 @@
 {
-  "week": "2026-W48",
+  "week": "2026-W49",
   "articles": [
     {
-      "title": "初心者がダイエットアプリ作ってみた【個人開発】",
-      "url": "https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2",
-      "stocks": 19,
+      "title": "エージェントの返答を「見て分かる」形で受け取る：VS Code の /html-preview と /vscode-ui、画面添付と Mark Up を整理した",
+      "url": "https://qiita.com/shahin0809/items/2719c0039c4e947cf05d",
+      "stocks": 14,
       "tags": [
-        "個人開発",
-        "初心者",
-        "ClaudeCode",
-        "生成AI",
-        "AI"
-      ],
-      "posted": true
-    },
-    {
-      "title": "Reactを使っているそこの学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？",
-      "url": "https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b",
-      "stocks": 7,
-      "tags": [
-        "React",
-        "SpringBoot",
-        "Java",
-        "技術選定",
-        "ポエム"
-      ],
-      "posted": true
-    },
-    {
-      "title": "ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI",
-      "url": "https://qiita.com/k2_naka/items/7ae283ff0157c35aee60",
-      "stocks": 5,
-      "tags": [
-        "ゆうちょ銀行",
-        "勘定系オープン化",
-        "脱メインフレーム",
-        "NTTデータ",
+        "VSCode",
+        "GitHubCopilot",
+        "AIエージェント",
+        "GitHub",
         "生成AI"
       ],
       "posted": true
     },
     {
-      "title": "Elasticsearchの権限変更が検索に反映されない事故を防ぐ ACL同期の実装",
-      "url": "https://qiita.com/takumi_engineer/items/d78243f4c4c47c9c960d",
-      "stocks": 4,
+      "title": "【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか",
+      "url": "https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae",
+      "stocks": 14,
       "tags": [
-        "Elasticsearch",
-        "Django",
-        "Python",
-        "全文検索",
-        "Security"
+        "GitHub",
+        "GitHubActions",
+        "GitHubCopilot",
+        "Security",
+        "devops"
       ],
-      "posted": true
+      "posted": false
     },
     {
-      "title": "Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！",
-      "url": "https://qiita.com/yuyanz/items/293c2da6563e53cce85d",
-      "stocks": 30,
+      "title": "委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた",
+      "url": "https://qiita.com/songchong/items/266ec70bc8f698aeaab9",
+      "stocks": 16,
+      "tags": [
+        "Security",
+        "初心者",
+        "情シス",
+        "サイバーセキュリティ",
+        "SaaS"
+      ],
+      "posted": false
+    },
+    {
+      "title": "Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件",
+      "url": "https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9",
+      "stocks": 14,
       "tags": [
         "Microsoft",
-        "M365",
         "copilot",
-        "なんでもCopilot",
-        "AI"
-      ],
-      "posted": true
-    },
-    {
-      "title": "GASエディタに Gemini が来ない。聞いたら、とっくに来てた ── 爆速生成を GASクイックで資産化する話",
-      "url": "https://qiita.com/shu15511551/items/a71b5715cacb83fa055c",
-      "stocks": 5,
-      "tags": [
-        "Gemini",
-        "Python",
-        "AIエージェント",
         "AI",
-        "ClaudeCode"
+        "生成AI",
+        "なんでもCopilot"
       ],
-      "posted": true
+      "posted": false
     },
     {
-      "title": "【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた",
-      "url": "https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0",
+      "title": "それと貴様はひとつC#/.NET に対して大きな誤解をしている",
+      "url": "https://qiita.com/ymd65536/items/fe6633f3eb9912b5fdb0",
       "stocks": 7,
       "tags": [
-        "AWS",
-        "lambda",
-        "IAM",
-        "Terraform",
-        "ネタ"
+        "C#",
+        "dotnet",
+        "Microsoft"
       ],
-      "posted": true
+      "posted": false
+    },
+    {
+      "title": "ブラウザのデータ保存、どれが安全なのか？ IndexedDB など7 種の保存先を「XSS耐性・容量・暗号化・リスク」で比較してみた（ LocalStorage・IndexedDB・Cookie・chrome.storage・OPFS など）",
+      "url": "https://qiita.com/songchong/items/b535cffe00b67e9cf65f",
+      "stocks": 10,
+      "tags": [
+        "JavaScript",
+        "初心者",
+        "Security",
+        "HTML5",
+        "Chrome"
+      ],
+      "posted": false
+    },
+    {
+      "title": "手動診断でしか見つからない脆弱性の話",
+      "url": "https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3",
+      "stocks": 6,
+      "tags": [
+        "Security",
+        "脆弱性診断",
+        "手動診断",
+        "自動スキャン"
+      ],
+      "posted": false
     }
   ]
 }
