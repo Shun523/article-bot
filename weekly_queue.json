@@ -62,7 +62,7 @@
         "dotnet",
         "Microsoft"
       ],
-      "posted": false
+      "posted": true
     },
     {
       "title": "ブラウザのデータ保存、どれが安全なのか？ IndexedDB など7 種の保存先を「XSS耐性・容量・暗号化・リスク」で比較してみた（ LocalStorage・IndexedDB・Cookie・chrome.storage・OPFS など）",
