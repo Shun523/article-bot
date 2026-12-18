@@ -61,7 +61,7 @@
         "Windows",
         "脆弱性"
       ],
-      "posted": false
+      "posted": true
     },
     {
       "title": "Actions ログの Secret scanning が GA！マスキングとの違いと、アラートが出たときの初動",
