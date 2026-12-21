@@ -1,93 +1,90 @@
 {
-  "week": "2026-W50",
+  "week": "2026-W51",
   "articles": [
     {
-      "title": "Entra ID は1テナントが基本 ー テナント設計のベストプラクティス（One Entra ID）",
-      "url": "https://qiita.com/katohiro_fi/items/30fd5a300aa1e9e2d3d0",
-      "stocks": 5,
-      "tags": [
-        "Microsoft",
-        "EntraID",
-        "アーキテクチャ",
-        "Azure"
-      ],
-      "posted": true
-    },
-    {
-      "title": "SF 小説を読むとき AI に宇宙船の 3D モデルを作ってもらったら読書体験が最高になりました (個人の感想)",
-      "url": "https://qiita.com/Ryo-Nakano/items/40ca338659ae49be344f",
+      "title": "【Oracle AI Database@マルチクラウド】3つの認定で比較したクラウドとの繋ぎ方",
+      "url": "https://qiita.com/KyoyaNishida/items/ba8cb9222d6af6dfed5f",
       "stocks": 10,
       "tags": [
-        "AI",
-        "AIエージェント",
-        "SF",
-        "読書",
-        "ポエム"
+        "oci",
+        "oraclecloud",
+        "AWS",
+        "Azure",
+        "GoogleCloud"
       ],
       "posted": true
     },
     {
-      "title": "GH-300（GitHub Copilot）合格体験記 ",
-      "url": "https://qiita.com/shahin0809/items/d9e25f8342ecf3c2817d",
-      "stocks": 17,
+      "title": "その無茶ぶり、RがGISで解決します！",
+      "url": "https://qiita.com/kenkenvw/items/788a8ab0a2b964b8cb1f",
+      "stocks": 2,
       "tags": [
+        "GIS",
+        "R",
+        "QGIS"
+      ],
+      "posted": false
+    },
+    {
+      "title": "Issue status と Project の Status、同期する？ しない？ Sync with issue status の使い分けと Repository boards 運用",
+      "url": "https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af",
+      "stocks": 18,
+      "tags": [
+        "GitHub",
+        "GitHubProjects",
+        "issue",
         "GitHubCopilot",
-        "GitHub",
-        "資格",
-        "Udemy",
-        "GH-300"
+        "GitHubActions"
       ],
-      "posted": true
+      "posted": false
     },
     {
-      "title": "AI slopを直すのは、自分がムカつくからか、相手のためか",
-      "url": "https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64",
-      "stocks": 11,
+      "title": "CopilotライセンスなしでWork IQ APIをPowerShellから叩いてみた",
+      "url": "https://qiita.com/DaddyDaddy/items/eb3987107d64c0833749",
+      "stocks": 2,
       "tags": [
-        "AI",
-        "生成AI",
-        "文章"
+        "PowerShell",
+        "Microsoft365",
+        "copilot",
+        "workiq",
+        "MCP"
       ],
-      "posted": true
+      "posted": false
     },
     {
-      "title": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った",
-      "url": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca",
-      "stocks": 36,
+      "title": "Amazon Ergoについて少し調べたこと",
+      "url": "https://qiita.com/moritalous/items/06ca5e6911dd8a91a230",
+      "stocks": 2,
       "tags": [
-        "Network",
+        "AWS",
+        "bedrock",
+        "AmazonErgo"
+      ],
+      "posted": false
+    },
+    {
+      "title": "「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
+      "url": "https://qiita.com/tamura__246/items/95114ac9a66185aeaec3",
+      "stocks": 8,
+      "tags": [
+        "脆弱性",
+        "正規表現",
         "Security",
-        "インフラ",
-        "Windows",
-        "脆弱性"
+        "Java",
+        "SpringBoot"
       ],
-      "posted": true
+      "posted": false
     },
     {
-      "title": "Actions ログの Secret scanning が GA！マスキングとの違いと、アラートが出たときの初動",
-      "url": "https://qiita.com/shahin0809/items/8a37b7d038e5a888cca7",
-      "stocks": 17,
+      "title": "C言語未経験から3ヶ月でゲーム制作に挑戦",
+      "url": "https://qiita.com/murasakinoryupi/items/870edd24fd87acff1042",
+      "stocks": 2,
       "tags": [
-        "GitHub",
-        "GitHubActions",
-        "Security",
-        "SecretScanning",
-        "GitHubAdvancedSecurity"
+        "プログラミング初心者",
+        "C",
+        "ゲーム制作"
       ],
-      "posted": true
-    },
-    {
-      "title": "プロンプトを毎回書くのをやめて、AIの仕事を「設計」してみた",
-      "url": "https://qiita.com/himorish/items/36dd54a38e006baea2fc",
-      "stocks": 6,
-      "tags": [
-        "AI",
-        "生成AI",
-        "AIエージェント",
-        "LLM",
-        "ClaudeCode"
-      ],
-      "posted": true
+      "posted": false
     }
   ]
 }
