@@ -23,7 +23,7 @@
         "R",
         "QGIS"
       ],
-      "posted": false
+      "posted": true
     },
     {
       "title": "Issue status と Project の Status、同期する？ しない？ Sync with issue status の使い分けと Repository boards 運用",
