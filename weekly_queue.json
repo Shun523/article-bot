@@ -60,7 +60,7 @@
         "bedrock",
         "AmazonErgo"
       ],
-      "posted": false
+      "posted": true
     },
     {
       "title": "「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
