@@ -1,90 +1,95 @@
 {
-  "week": "2026-W51",
+  "week": "2026-W52",
   "articles": [
     {
-      "title": "【Oracle AI Database@マルチクラウド】3つの認定で比較したクラウドとの繋ぎ方",
-      "url": "https://qiita.com/KyoyaNishida/items/ba8cb9222d6af6dfed5f",
-      "stocks": 10,
+      "title": "Copilotクレジットの消費をPower Automateで毎日記録してPower BIで見える化する",
+      "url": "https://qiita.com/DaddyDaddy/items/427812264b8d718a9c93",
+      "stocks": 3,
       "tags": [
-        "oci",
-        "oraclecloud",
-        "AWS",
-        "Azure",
-        "GoogleCloud"
+        "PowerAutomate",
+        "PowerBI",
+        "PowerPlatform",
+        "MicrosoftGraph",
+        "copilot"
       ],
       "posted": true
     },
     {
-      "title": "その無茶ぶり、RがGISで解決します！",
-      "url": "https://qiita.com/kenkenvw/items/788a8ab0a2b964b8cb1f",
-      "stocks": 2,
+      "title": "「人が書きました」っていいよね",
+      "url": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448",
+      "stocks": 3,
       "tags": [
-        "GIS",
-        "R",
-        "QGIS"
+        "AIではなく人間が書いてます",
+        "人が書きました",
+        "手書き",
+        "技術記事を書く技術"
       ],
-      "posted": true
+      "posted": false
     },
     {
-      "title": "Issue status と Project の Status、同期する？ しない？ Sync with issue status の使い分けと Repository boards 運用",
-      "url": "https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af",
-      "stocks": 18,
+      "title": "JEPA特集2025~2026",
+      "url": "https://qiita.com/sakai1250/items/106b0e2cc1b216effcc0",
+      "stocks": 3,
       "tags": [
-        "GitHub",
-        "GitHubProjects",
-        "issue",
-        "GitHubCopilot",
-        "GitHubActions"
+        "jepa",
+        "自己教師あり学習",
+        "世界モデル",
+        "深層学習",
+        "論文紹介"
       ],
-      "posted": true
+      "posted": false
     },
     {
-      "title": "CopilotライセンスなしでWork IQ APIをPowerShellから叩いてみた",
-      "url": "https://qiita.com/DaddyDaddy/items/eb3987107d64c0833749",
-      "stocks": 2,
+      "title": "「ありがとう」と「対話」でつくる心理的安全性 ― 受け止めると受け入れるは違う、現場リーダーの実践",
+      "url": "https://qiita.com/teppei19980914/items/77de60fa4e731ca9edf7",
+      "stocks": 6,
       "tags": [
-        "PowerShell",
-        "Microsoft365",
-        "copilot",
-        "workiq",
-        "MCP"
+        "心理的安全性",
+        "心理的安全性のつくりかた",
+        "リーダーシップ",
+        "組織開発",
+        "コミュニケーション"
       ],
-      "posted": true
+      "posted": false
     },
     {
-      "title": "Amazon Ergoについて少し調べたこと",
-      "url": "https://qiita.com/moritalous/items/06ca5e6911dd8a91a230",
-      "stocks": 2,
-      "tags": [
-        "AWS",
-        "bedrock",
-        "AmazonErgo"
-      ],
-      "posted": true
-    },
-    {
-      "title": "「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
-      "url": "https://qiita.com/tamura__246/items/95114ac9a66185aeaec3",
+      "title": "2026年脆弱性報告の大幅増をデータで分析する",
+      "url": "https://qiita.com/tamura__246/items/b92c85e282d87f4a1392",
       "stocks": 8,
       "tags": [
         "脆弱性",
-        "正規表現",
-        "Security",
         "Java",
-        "SpringBoot"
+        "データ分析",
+        "AI",
+        "生成AI"
       ],
-      "posted": true
+      "posted": false
     },
     {
-      "title": "C言語未経験から3ヶ月でゲーム制作に挑戦",
-      "url": "https://qiita.com/murasakinoryupi/items/870edd24fd87acff1042",
-      "stocks": 2,
+      "title": "AIエージェントの検索は1回では終わらない ― Context EngineeringとMilvusによる検索基盤設計",
+      "url": "https://qiita.com/sphereSky/items/f98311394320b06f8d59",
+      "stocks": 3,
       "tags": [
-        "プログラミング初心者",
-        "C",
-        "ゲーム制作"
+        "Milvus",
+        "AIエージェント",
+        "ContextEngineering",
+        "rag",
+        "MCP"
       ],
-      "posted": true
+      "posted": false
+    },
+    {
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
+      "stocks": 23,
+      "tags": [
+        "個人開発",
+        "AI",
+        "生成AI",
+        "AIエージェント",
+        "ClaudeCode"
+      ],
+      "posted": false
     }
   ]
 }
