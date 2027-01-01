@@ -63,7 +63,7 @@
         "AI",
         "生成AI"
       ],
-      "posted": false
+      "posted": true
     },
     {
       "title": "AIエージェントの検索は1回では終わらない ― Context EngineeringとMilvusによる検索基盤設計",
